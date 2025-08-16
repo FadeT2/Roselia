@@ -1,0 +1,43 @@
+@use "variables" as v;
+/*Main Index*/
+.indexmain {
+    p {
+        font-size: 20px;
+        margin: 15px;
+    }
+    h2 {
+        margin-top: 22px;
+        color: rgb(49, 1, 49);
+        text-decoration: underline rgb(47, 2, 73);
+    }
+    .imgdemo {
+        display: flex;
+        justify-content: center;
+        img{
+            width: 150vh;
+            height: 50vh;
+            margin: 50px;
+        }
+
+    }
+    img {
+        display: flex;
+        width: 80px;
+        height: 80px;
+    }
+    div {
+        display: flex;
+    }
+}
+@include v.mobile {
+    .indexmain {
+        div {
+            display: flex;
+            flex-direction: row;
+            img{
+                width: 50px;
+                height: 50px;
+            }
+        }
+    }
+}

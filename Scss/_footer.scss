@@ -1,0 +1,79 @@
+@use "variables" as v;
+/*footer*/
+
+footer {
+    .formulariof {
+        display: flex;
+        justify-content: center;
+    }
+    p {
+        display: flex;
+        justify-content: center;
+        font-size: 18px;
+        margin: 10px;
+    }
+    a {
+        display: flex;
+        justify-content: center;
+        border-radius: 15px;
+        padding: 5px;
+        margin: 5px;
+        text-decoration: none;
+        color: rgb(87, 0, 138);
+    }
+    h2 {
+        display: flex;
+        justify-content: center;
+        margin: 40px;
+    }
+    .cuentasf {
+        display: flex;
+        justify-content: space-around;
+        }
+        img {
+            width: 60px;
+            height: 60px;
+            
+        }
+    .bushiro {
+        display: flex;
+        justify-content: center;
+        img {
+            height: 80px;
+            margin: 20px;
+            width: 314px;
+        }
+    }
+    h4 {
+        display: flex;
+        justify-content: center;
+        margin: 20px;
+    }
+    .vibrate :hover{
+        animation: vibrate 2s infinite;
+        @keyframes vibrate{
+            0% {
+                transform: translateX(0);
+            }
+            25%{
+                transform: translateX(-25px);
+            }
+            50%{
+                transform: translateX(0);
+            }
+            25%{
+                transform: translateX(25px);
+            }
+            0% {
+                transform: translateX(0);
+            }
+        }
+    }
+        @include v.mobile {
+        footer {
+            display: flex;
+            align-content: center;
+            flex-direction: column;
+        }
+    }
+}

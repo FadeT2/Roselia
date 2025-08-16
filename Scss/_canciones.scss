@@ -1,0 +1,48 @@
+    @use "_variables" as v;
+
+    /*Canciones*/
+    .canciones {
+        h2 {
+            text-align: center;
+            text-decoration: underline rgb(47, 2, 73);
+        }
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        aside {
+            margin: 30px;
+            border: 3px solid rgb(49, 1, 49);
+            border-radius: 15px;
+            padding: 3px;
+            a {
+                display: flex;
+                justify-content: center;
+                color: rgb(49, 1, 49);
+                font-size: 18px;
+            }
+        }
+        iframe {
+            border: solid rgb(87, 0, 138);
+            border-radius: 10px;
+        }
+        h5{
+            font-size: 25px;
+            text-align: center;
+            text-decoration: underline rgb(24, 2, 87);
+        }
+        span {
+            color: rgb(24, 2, 87);
+            text-decoration: underline rgb(47, 2, 73);
+            font-size: 15px;
+            }
+
+            @include v.mobile {
+                iframe {
+                    width: 400px;
+                }
+                p {
+                    padding: 25px;
+                }
+            }
+}

@@ -1,0 +1,60 @@
+@use "_variables" as v;
+
+header {
+    background-color: rgb(18, 0, 43);
+    font-family: "Cardo", serif;
+    h1 {
+        margin-top: 20px;
+        font-size: 80px;
+        color: rgb(46, 25, 167);
+    }
+    span {
+        color: v.$spancolor;
+    }
+    height: 40vh;
+    display: flex;
+    justify-content: space-around;
+    img {
+        height: 25vh;
+        width: 60vh;
+    }
+    ul {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        li {
+            border: 3px solid rgb(49, 1, 49);
+            background-color: rgb(50, 9, 165);
+            border-radius: 15px;
+            padding: 10px;
+            margin: 10px;
+            margin-top: 50px;
+            a {
+                text-decoration: none;
+                color: rgb(255, 255, 255);
+            }
+        }
+    }
+    @include v.mobile{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        h1{
+            display: none;
+        }
+        ul {
+            li{
+                margin-top: 5px;
+                margin: 5px;
+            }
+        }
+
+}
+}
+
+
+body {
+    font-family: "Cardo", serif;
+}

@@ -1,0 +1,42 @@
+@use "variables" as v;
+
+    /*Galleria*/
+    .galleria-a {
+        display: flex;
+        justify-content: space-around;
+        div {
+            border: 2px solid rgb(49, 1, 49);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px;
+        }
+        h2 {
+            text-align: center;
+        }
+        img {
+            display: flex;
+            justify-content: center;
+            width: 100vh;
+            height: 80vh;
+            margin: 40px;
+        }
+        h3 {
+            display: flex;
+            justify-content: center;
+
+        }
+}
+@include v.mobile {
+            div {
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                width: 350px;
+            }
+            .galleria-a img {
+                width: 300px;
+                height: 300px;
+                margin: 0px;
+            }
+            
+        }

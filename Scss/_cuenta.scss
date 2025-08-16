@@ -1,0 +1,60 @@
+@use "_variables" as v;
+/*Cuenta*/
+
+.formulariom {
+    section {
+        display: flex;
+        justify-content: center;
+    }
+    h2 {
+        text-align: center;
+        text-decoration: underline rgb(49, 1, 49);
+        margin: 10px;
+    }
+    p {
+        text-align: center;
+        font-size: 25px;
+        margin: 10px;
+    }
+    form {
+        width: 80vh;
+        display: flex;
+        flex-direction: column;
+        margin: 50px;
+        border: 5px solid rgb(47, 2, 73);
+        border-radius: 15px;
+        padding: 20px;
+    }
+    label {
+        margin: 5px;
+        text-decoration: underline rgb(24, 2, 87);
+        color: rgb(45, 0, 87);
+    }
+    div {
+        margin: 10px;
+    }
+    }
+    @include v.mobile {
+            section {
+            display: flex;
+            flex-direction: column;
+        }
+        .formulariom form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            width: 350px;
+        }
+        div {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            width: 0px;
+            margin: 5px;
+        }
+        input {
+            width: 200px;
+        }
+}
